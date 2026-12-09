@@ -1,0 +1,10 @@
+bnode - bootnode -nodekey "./boot.key" -verbosity 7 -addr "127.0.0.1:30301"
+node1 - geth --networkid 14333 --datadir "./data" --bootnodes enode://e35912a7e476640f1e065059d3a39d167af09236dad8fed1219a1fc7f674849828a45dd891abcdf7b4bc3c6cdba342d36f2381795464302d994b0684a2422ac6@127.0.0.1:0?discport=30301 --port 30303 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8545 --unlock 0x4dBfD0c53ada3091f17b3696192dd23Bb9047f5B --password password.txt --mine console
+node2 - geth --networkid 14333 --datadir "./data" --bootnodes enode://e35912a7e476640f1e065059d3a39d167af09236dad8fed1219a1fc7f674849828a45dd891abcdf7b4bc3c6cdba342d36f2381795464302d994b0684a2422ac6@127.0.0.1:0?discport=30301 --port 30303 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8546 --unlock 0xb943136ec76409D984690FA74cFeCa03349c8fea --password password.txt console
+
+
+
+.\env\Scripts\activate
+
+python3 -m venv _env
+source _env/bin/activate

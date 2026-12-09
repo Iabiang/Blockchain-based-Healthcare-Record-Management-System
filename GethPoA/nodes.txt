@@ -1,0 +1,18 @@
+bootnode : bootnode -nodekey "./boot.key" -verbosity 7 -addr "127.0.0.1:30301"
+
+node1 : geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30303 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8545 --unlock 0x84D6133816032D4257e6b5FDCeCAA39DF0CF492D --password password.txt --mine console
+
+
+node2 : geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30304 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8546 --unlock 0x9a1b1149b51A1cbB381B96BbD935328263C382dB --password password.txt console
+
+
+node3 : geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30305 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8547 --unlock 0x0784D82A629988C0437C538935E58b411602720f --password password.txt console
+
+
+node4 : geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30306 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8548 --unlock 0xf8E557A609d327ABE6218F7923C5e31c575C6e79 --password password.txt --mine console
+
+
+node5 : geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30307 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8549 --unlock 0xbbe5299ec2C8d85ff8d58289Cd9F8794261538F4 --password password.txt --mine console
+
+
+enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301

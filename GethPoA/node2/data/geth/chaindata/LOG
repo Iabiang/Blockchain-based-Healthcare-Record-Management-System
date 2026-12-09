@@ -1,0 +1,20 @@
+=============== Mar 3, 2021 (IST) ===============
+21:44:01.126629 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+21:44:01.133780 db@open opening
+21:44:01.134766 version@stat F·[] S·0B[] Sc·[]
+21:44:01.138781 db@janitor F·2 G·0
+21:44:01.138781 db@open done T·5.0008ms
+21:44:01.217417 db@close closing
+21:44:01.218408 db@close done T·990.3µs
+=============== Mar 3, 2021 (IST) ===============
+23:32:21.029487 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+23:32:21.030474 version@stat F·[] S·0B[] Sc·[]
+23:32:21.030474 db@open opening
+23:32:21.030474 journal@recovery F·1
+23:32:21.033466 journal@recovery recovering @1
+23:32:21.036459 memdb@flush created L0@2 N·622 S·50KiB "\x02d\xfc..\x19Ba,v430":"\xfe\x88\xcf..H\xef\xcc,v362"
+23:32:21.039443 version@stat F·[1] S·50KiB[50KiB] Sc·[0.25]
+23:32:21.044454 db@janitor F·3 G·0
+23:32:21.044454 db@open done T·13.9804ms
+23:32:37.999745 db@close closing
+23:32:37.999745 db@close done T·0s

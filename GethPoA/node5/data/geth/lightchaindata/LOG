@@ -1,0 +1,8 @@
+=============== Mar 17, 2021 (IST) ===============
+21:06:59.157318 log@legend F·NumFile S·FileSize N·Entry C·BadEntry B·BadBlock Ke·KeyError D·DroppedEntry L·Level Q·SeqNum T·TimeElapsed
+21:06:59.206543 db@open opening
+21:06:59.209143 version@stat F·[] S·0B[] Sc·[]
+21:06:59.250638 db@janitor F·2 G·0
+21:06:59.250638 db@open done T·43.6312ms
+21:06:59.323565 db@close closing
+21:06:59.324568 db@close done T·1.0034ms

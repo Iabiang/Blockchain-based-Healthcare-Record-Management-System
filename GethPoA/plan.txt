@@ -1,0 +1,25 @@
+try to deploy smart contract using web3.py
+
+
+
+run bootnode : bootnode -nodekey "./boot.key" -verbosity 7 -addr "127.0.0.1:30301"
+
+
+
+geth command for primary_hospital (127.0.0.1:8545) ----  miner ---- reflected in Remix: geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30303 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8545 --unlock 0x84D6133816032D4257e6b5FDCeCAA39DF0CF492D --password password.txt --mine console
+
+	one account: web3.eth.accounts[0]: 0x84D6133816032D4257e6b5FDCeCAA39DF0CF492D
+
+
+
+geth command for patient (127.0.0.1:8546) ---- reflected in web3: geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30304 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8546 --unlock 0x9a1b1149b51A1cbB381B96BbD935328263C382dB --password password.txt console
+
+	one account: web3.eth.accounts[0]: 0x9a1b1149b51A1cbB381B96BbD935328263C382dB
+
+	deploy smart contract from this node
+
+
+
+geth command for secondary_hospital (127.0.0.1:8547) ---- reflected in web3: geth --networkid 14333 --datadir "./data" --bootnodes enode://0ebe12f1173a62152e5d966b3a9a51fe575482c401b6a4f5cdad0c0dfabf8f4568de5c46546e5c5bb3e06a6492f5794ba17ec45bd1a0bdf9859f2092ba53080e@127.0.0.1:0?discport=30301 --port 30305 --ipcdisable --syncmode full --rpc --allow-insecure-unlock --rpccorsdomain "*" --rpcport 8547 --unlock 0x0784D82A629988C0437C538935E58b411602720f --password password.txt console
+
+	one account: web3.eth.accounts[0]: 0x0784D82A629988C0437C538935E58b411602720f
